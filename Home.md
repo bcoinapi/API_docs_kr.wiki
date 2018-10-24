@@ -655,7 +655,7 @@ POST
 | fee               | 거래 수속비                                   |
 | state             | 의뢰증서 상태  UNDEAL: 미성립，PARTDEAL: 부분 성립，DEAL: 완전 성립，CANCEL:  이미 취소 |
 | matchType         | 매칭 유형：PASSIVE- 피동적인 매칭，ACTIVE- 주동적인 매칭   |
-| dealNo            | 거래 번호 
+| dealNo            | 거래 번호                                   |
 | symbol            | 거래쌍                                      |
 | detail            | 거래명세                                     |
 | utcDeal           | 타임스탬프(밀리 초수)                             |
